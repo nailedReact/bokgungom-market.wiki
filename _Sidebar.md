@@ -35,7 +35,6 @@
 - [🪄 브랜치 자동화 설정 내용](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%AA%84-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9E%90%EB%8F%99%ED%99%94-%EC%84%A4%EC%A0%95-%EB%82%B4%EC%9A%A9)
 </div>
 </details>
-
 <details>
 <summary><h2>&nbsp; ☄️ 트러블 슈팅<h2></summary>
 <div markdown="1">
