@@ -7,13 +7,12 @@
 
 
 - [스플래시 페이지](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%96%A5%EF%B8%8F-%F0%9F%93%B1-%EB%B3%B5%EA%B7%BC%EA%B3%B0%EB%A7%88%EC%BC%93-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EB%AA%85#%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C-%ED%8E%98%EC%9D%B4%EC%A7%80)
-<h2>
+
 <details>
-<summary><h2> 🖥️📱 복근곰마켓 페이지 설명<h2></summary>
-</h2>
+<summary><h2>&nbsp; 🖥️📱 복근곰마켓 페이지 설명<h2></summary>
 <div markdown="1">
 
-안녕
+- [스플래시 페이지](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%96%A5%EF%B8%8F-%F0%9F%93%B1-%EB%B3%B5%EA%B7%BC%EA%B3%B0%EB%A7%88%EC%BC%93-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EB%AA%85#%EC%8A%A4%ED%94%8C%EB%9E%98%EC%8B%9C-%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 </div>
 </details>
