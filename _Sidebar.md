@@ -31,4 +31,12 @@
 ## [🤝 협업 가이드](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%A4%9D-%ED%98%91%EC%97%85-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%83%9D%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [🪄 브랜치 자동화 설정 내용](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%AA%84-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%9E%90%EB%8F%99%ED%99%94-%EC%84%A4%EC%A0%95-%EB%82%B4%EC%9A%A9)
 
-## ☄️ 트러블 슈팅
+
+<details>
+<summary><h2>&nbsp; ☄️ 트러블 슈팅<h2></summary>
+<div markdown="1">
+
+- [🛠️ display: none에서 transition 적용 안됨](https://github.com/nailedReact/bokgungom-market/wiki/%E2%98%84%EF%B8%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:-display:-none%EC%97%90%EC%84%9C-transition-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%A8)
+
+</div>
+</details>
