@@ -2,3 +2,5 @@
 
 - [📨 커밋 컨벤션](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%93%A8-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [⌨️ 코드 컨벤션](https://github.com/nailedReact/bokgungom-market/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+### [🖥️📱 복근곰마켓 페이지 설명](https://github.com/nailedReact/bokgungom-market/wiki/%F0%9F%96%A5%EF%B8%8F-%F0%9F%93%B1-%EB%B3%B5%EA%B7%BC%EA%B3%B0%EB%A7%88%EC%BC%93-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EB%AA%85)
