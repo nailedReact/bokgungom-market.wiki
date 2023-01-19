@@ -1,5 +1,5 @@
 
-<img src="https://velog.velcdn.com/images/sasha1107/post/9b256b31-9ed3-4ddc-a7d7-bd0e1b0f0d95/image.png" width=50%/>
+<img src="https://velog.velcdn.com/images/sasha1107/post/9b256b31-9ed3-4ddc-a7d7-bd0e1b0f0d95/image.png" width=70%/>
 
 프로젝트 첫 배포 후 라이트 하우스에서 성능을 측정해보니 성능 65점, 접근성 86점으로 개선해야 하는 수치가 나왔다.
 첫번째 리팩토링으로 이미지 스프라이트를 사용하여 성능 점수를 높여보고자 했다. 
@@ -120,7 +120,7 @@ const SocialSVG = ({id, color, size=24}) => (
 
 ## Lighthouse 결과
 
-<img src="https://velog.velcdn.com/images/sasha1107/post/ce632d09-7a14-4f4d-a991-e59f43e92c50/image.png" width=50%/>
+<img src="https://velog.velcdn.com/images/sasha1107/post/ce632d09-7a14-4f4d-a991-e59f43e92c50/image.png" width=70%/>
 
 이렇게 많이 오르는건 예상하지 못했는데 성능 면에서 20점 가까이 상승했다!!!
 할 때마다 오차 범위가 있어 나중에 했을 때는 86점보다 낮게 나올 때도 있었는데, 그래도 결과적으로 이제 80점 아래로는 내려가지 않는다.
