@@ -115,7 +115,6 @@ const SocialSVG = ({id, color, size=24}) => (
 ### 스프라이트 제외 페이지들
 
 <img src="https://velog.velcdn.com/images/sasha1107/post/7c5aee38-751b-4861-8f71-ed61dc91dbbd/image.png" width=50%/>
-![]()
 
 89%의 이미지 용량을 줄일 수 있었다!!
 
