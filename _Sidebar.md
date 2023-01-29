@@ -36,3 +36,12 @@
 
 </div>
 </details>
+
+<details>
+<summary><h2>&nbsp; ⚙️ 리팩토링<h2></summary>
+<div markdown="1">
+
+- [🔧 SVG로 스프라이트 기법 사용하기](https://github.com/nailedReact/bokgungom-market/wiki/%E2%9A%99%EF%B8%8F-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81:-SVG%EB%A1%9C-%EC%8A%A4%ED%94%84%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EA%B8%B0%EB%B2%95-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+
+</div>
+</details>
