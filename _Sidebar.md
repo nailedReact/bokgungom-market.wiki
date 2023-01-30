@@ -33,6 +33,7 @@
 <div markdown="1">
 
 - [🛠️ display: none에서 transition 적용 안됨](https://github.com/nailedReact/bokgungom-market/wiki/%E2%98%84%EF%B8%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:-display:-none%EC%97%90%EC%84%9C-transition-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%A8)
+- [🛠️검색에서 과도한 API 통신으로 성능저하](https://github.com/nailedReact/bokgungom-market/wiki/%E2%98%84%EF%B8%8F-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-:-display:-none%EC%97%90%EC%84%9C-transition-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%A8)
 
 </div>
 </details>
